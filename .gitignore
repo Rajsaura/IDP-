@@ -1,0 +1,72 @@
+
+# ==============================
+# Python generated files
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# ==============================
+# Virtual environments
+# ==============================
+.venv/
+venv/
+env/
+
+# ==============================
+# IDE and editor files
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Raw and processed datasets
+# ==============================
+data/raw/
+data/processed/
+
+# ==============================
+# Trained models
+# ==============================
+models/*.keras
+models/*.h5
+models/*.pkl
+models/*.joblib
+
+# ==============================
+# Experiment results
+# ==============================
+results/
+
+# ==============================
+# Logs and temporary files
+# ==============================
+*.log
+*.tmp
+*.bak
+
+# ==============================
+# Environment variables and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# OS generated files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+# Original datasets in project root
+Crop recommendation dataset.csv
+crop_yield.csv
